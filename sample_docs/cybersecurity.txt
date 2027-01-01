@@ -1,0 +1,10 @@
+# Cybersecurity Basics
+
+Cybersecurity is the practice of protecting computers, networks, applications, and data from unauthorized access.
+Organizations protect customer information using encryption, access control, multi-factor authentication, and regular security updates.
+Encryption converts readable information into a form that cannot be understood without the correct key.
+Access control ensures that employees can only view the resources required for their jobs.
+Multi-factor authentication asks users to prove their identity using more than one factor, such as a password and a phone code.
+
+A security incident may happen when an attacker steals credentials, exploits an outdated application, or tricks an employee with a phishing message.
+Regular backups help organizations recover information after accidental deletion or ransomware.

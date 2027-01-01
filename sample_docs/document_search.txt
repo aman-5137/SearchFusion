@@ -1,0 +1,7 @@
+# Document Search
+
+A document search system helps people find useful information inside a collection of files.
+Keyword search looks for exact terms or related text tokens. Semantic search represents text as numerical embeddings and compares their meaning.
+A vector database stores embeddings and can retrieve vectors that are close to a query vector.
+Chunking divides a long document into smaller sections so that search can return a focused passage instead of an entire file.
+Hybrid search combines keyword matching with semantic similarity to improve retrieval in cases where exact terms and meaning both matter.

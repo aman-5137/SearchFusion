@@ -1,0 +1,9 @@
+# Machine Learning Overview
+
+Machine learning is a branch of artificial intelligence in which computer systems learn patterns from data.
+A supervised learning model is trained using examples that contain input features and known target labels.
+Classification predicts a category, such as spam or not spam. Regression predicts a numerical value, such as a house price.
+Training data is used to fit a model, while test data estimates how well the model performs on unseen examples.
+
+Data preprocessing can include handling missing values, scaling numerical features, and converting categories into numerical representations.
+Model evaluation metrics include accuracy, precision, recall, and F1 score.
